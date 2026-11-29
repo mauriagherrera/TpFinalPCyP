@@ -1,0 +1,17 @@
+{
+  "grupo": "Los Backyardigans",
+  "repositorio": "https://github.com/mauriagherrera/TpFinalPCyP",
+  "integrantes": [
+    {
+      "nombre": "Mauricio Agustin Herrera",
+      "documento": "44314290",
+      "usuarioGit": "mauriagherrera"
+    },
+    {
+      "nombre": "Martina Ciruzzi",
+      "documento": "46613367",
+      "usuarioGit": "marticiruzzi"
+    }
+  ]
+}
+
