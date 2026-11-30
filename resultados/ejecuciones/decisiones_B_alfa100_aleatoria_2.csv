@@ -1,0 +1,974 @@
+ms;disparada;despertables;elegida
+0;T0;;ninguna
+0;T0;;ninguna
+0;T0;;ninguna
+0;T1;;ninguna
+1;T6;;ninguna
+100;T2;;ninguna
+101;T7;;ninguna
+201;T3;T9;T9
+201;T9;T0;T0
+201;T0;;ninguna
+201;T1;;ninguna
+202;T8;T9;T9
+202;T9;T0;T0
+202;T0;;ninguna
+202;T6;;ninguna
+301;T2;;ninguna
+302;T7;;ninguna
+401;T3;T9;T9
+402;T9;T0;T0
+402;T0;;ninguna
+402;T1;;ninguna
+402;T8;T9;T9
+402;T9;T0;T0
+402;T0;;ninguna
+402;T6;;ninguna
+502;T2;;ninguna
+502;T7;;ninguna
+602;T3;T9;T9
+603;T9;T0;T0
+603;T0;;ninguna
+603;T1;;ninguna
+603;T8;T9;T9
+603;T9;T0;T0
+603;T0;;ninguna
+603;T6;;ninguna
+702;T2;;ninguna
+703;T7;;ninguna
+802;T3;T9;T9
+803;T9;T0;T0
+803;T0;;ninguna
+803;T1;;ninguna
+803;T8;T9;T9
+803;T9;T0;T0
+803;T0;;ninguna
+803;T6;;ninguna
+903;T2;;ninguna
+904;T7;;ninguna
+1004;T3;T9;T9
+1004;T9;T0;T0
+1004;T0;;ninguna
+1004;T1;;ninguna
+1004;T8;T9;T9
+1004;T9;T0;T0
+1004;T0;;ninguna
+1004;T6;;ninguna
+1104;T2;;ninguna
+1104;T7;;ninguna
+1205;T3;T9;T9
+1205;T9;T0;T0
+1205;T0;;ninguna
+1205;T1;;ninguna
+1205;T8;T9;T9
+1205;T9;T0;T0
+1205;T0;;ninguna
+1205;T6;;ninguna
+1306;T2;;ninguna
+1306;T7;;ninguna
+1406;T3;T9;T9
+1406;T9;T0;T0
+1406;T0;;ninguna
+1406;T1;;ninguna
+1406;T8;T9;T9
+1406;T9;T0;T0
+1406;T0;;ninguna
+1406;T6;;ninguna
+1506;T7;;ninguna
+1506;T2;;ninguna
+1607;T8;T9;T9
+1607;T9;T0;T0
+1607;T0;;ninguna
+1607;T3;T4 T9;T4
+1607;T4;T9;T9
+1607;T9;T0;T0
+1607;T0;;ninguna
+1707;T5;T1 T6 T9;T9
+1708;T9;T0 T1 T6;T6
+1708;T6;T0 T1;T1
+1708;T1;T0;T0
+1708;T0;;ninguna
+1807;T7;;ninguna
+1808;T2;;ninguna
+1907;T8;T9;T9
+1908;T9;T0;T0
+1908;T0;;ninguna
+1908;T6;;ninguna
+1908;T3;T9;T9
+1908;T9;T0;T0
+1908;T0;;ninguna
+1908;T1;;ninguna
+2008;T7;;ninguna
+2008;T2;;ninguna
+2108;T8;T9;T9
+2108;T9;T0;T0
+2108;T0;;ninguna
+2108;T6;;ninguna
+2109;T3;T9;T9
+2109;T9;T0;T0
+2109;T0;;ninguna
+2109;T1;;ninguna
+2209;T7;;ninguna
+2209;T2;;ninguna
+2309;T8;T9;T9
+2309;T9;T0;T0
+2309;T0;;ninguna
+2309;T6;;ninguna
+2309;T3;T9;T9
+2309;T9;T0;T0
+2309;T0;;ninguna
+2309;T1;;ninguna
+2409;T2;;ninguna
+2409;T7;;ninguna
+2510;T3;T9;T9
+2510;T9;T0;T0
+2510;T0;;ninguna
+2510;T8;T4 T9;T4
+2510;T4;T9;T9
+2510;T9;T0;T0
+2510;T0;;ninguna
+2610;T5;T1 T6 T9;T1
+2610;T1;T6 T9;T9
+2610;T9;T0 T6;T0
+2611;T0;T6;T6
+2611;T6;;ninguna
+2710;T7;;ninguna
+2711;T2;;ninguna
+2810;T8;T9;T9
+2811;T9;T0;T0
+2811;T0;;ninguna
+2811;T6;;ninguna
+2811;T3;T9;T9
+2811;T9;T0;T0
+2811;T0;;ninguna
+2811;T1;;ninguna
+2911;T7;;ninguna
+2911;T2;;ninguna
+3011;T8;T9;T9
+3012;T9;T0;T0
+3012;T0;;ninguna
+3012;T6;;ninguna
+3012;T3;T9;T9
+3012;T9;T0;T0
+3012;T0;;ninguna
+3012;T1;;ninguna
+3112;T7;;ninguna
+3112;T2;;ninguna
+3212;T8;T9;T9
+3213;T9;T0;T0
+3213;T0;;ninguna
+3215;T3;T4 T9;T9
+3215;T9;T0 T4;T0
+3215;T0;T4;T4
+3215;T4;;ninguna
+3316;T5;T1 T6 T9;T9
+3316;T9;T0 T1 T6;T6
+3316;T6;T0 T1;T0
+3316;T0;T1;T1
+3316;T1;;ninguna
+3416;T7;;ninguna
+3416;T2;;ninguna
+3517;T3;T9;T9
+3517;T9;T0;T0
+3517;T0;;ninguna
+3517;T8;T4 T9;T9
+3517;T9;T0 T4;T4
+3517;T4;T0;T0
+3517;T0;;ninguna
+3617;T5;T1 T6 T9;T1
+3617;T1;T6 T9;T6
+3617;T6;T9;T9
+3617;T9;T0;T0
+3617;T0;;ninguna
+3718;T7;;ninguna
+3718;T2;;ninguna
+3818;T3;T9;T9
+3818;T9;T0;T0
+3818;T0;;ninguna
+3818;T8;T4 T9;T9
+3818;T9;T0 T4;T0
+3818;T0;T4;T4
+3818;T4;;ninguna
+3919;T5;T1 T6 T9;T9
+3919;T9;T0 T1 T6;T1
+3919;T1;T0 T6;T0
+3919;T0;T6;T6
+3919;T6;;ninguna
+4018;T2;;ninguna
+4019;T7;;ninguna
+4119;T3;T9;T9
+4119;T9;T0;T0
+4119;T0;;ninguna
+4119;T1;;ninguna
+4119;T8;T9;T9
+4119;T9;T0;T0
+4119;T0;;ninguna
+4119;T6;;ninguna
+4219;T2;;ninguna
+4219;T7;;ninguna
+4319;T3;T9;T9
+4320;T9;T0;T0
+4320;T0;;ninguna
+4320;T1;;ninguna
+4320;T8;T9;T9
+4320;T9;T0;T0
+4320;T0;;ninguna
+4320;T6;;ninguna
+4420;T7;;ninguna
+4420;T2;;ninguna
+4520;T8;T9;T9
+4521;T9;T0;T0
+4521;T0;;ninguna
+4521;T6;;ninguna
+4521;T3;T9;T9
+4521;T9;T0;T0
+4521;T0;;ninguna
+4521;T1;;ninguna
+4621;T7;;ninguna
+4621;T2;;ninguna
+4721;T8;T9;T9
+4721;T9;T0;T0
+4722;T0;;ninguna
+4722;T3;T4 T9;T4
+4722;T4;T9;T9
+4722;T9;T0;T0
+4722;T0;;ninguna
+4821;T5;T1 T6 T9;T1
+4821;T1;T6 T9;T6
+4821;T6;T9;T9
+4821;T9;T0;T0
+4821;T0;;ninguna
+4922;T2;;ninguna
+4923;T7;;ninguna
+5022;T3;T9;T9
+5022;T9;T0;T0
+5022;T0;;ninguna
+5022;T1;;ninguna
+5023;T8;T9;T9
+5023;T9;T0;T0
+5023;T0;;ninguna
+5024;T6;;ninguna
+5122;T2;;ninguna
+5124;T7;;ninguna
+5223;T3;T9;T9
+5223;T9;T0;T0
+5223;T0;;ninguna
+5223;T1;;ninguna
+5223;T8;T9;T9
+5223;T9;T0;T0
+5223;T0;;ninguna
+5223;T6;;ninguna
+5323;T2;;ninguna
+5323;T7;;ninguna
+5423;T3;T9;T9
+5423;T9;T0;T0
+5423;T0;;ninguna
+5424;T8;T4 T9;T9
+5424;T9;T0 T4;T4
+5424;T4;T0;T0
+5424;T0;;ninguna
+5523;T5;T1 T6 T9;T1
+5523;T1;T6 T9;T9
+5523;T9;T0 T6;T0
+5523;T0;T6;T6
+5523;T6;;ninguna
+5624;T2;;ninguna
+5624;T7;;ninguna
+5724;T3;T9;T9
+5724;T9;T0;T0
+5724;T0;;ninguna
+5724;T1;;ninguna
+5724;T8;T9;T9
+5724;T9;T0;T0
+5724;T0;;ninguna
+5724;T6;;ninguna
+5825;T2;;ninguna
+5825;T7;;ninguna
+5925;T3;T9;T9
+5925;T9;T0;T0
+5925;T0;;ninguna
+5925;T1;;ninguna
+5925;T8;T9;T9
+5925;T9;T0;T0
+5925;T0;;ninguna
+5925;T6;;ninguna
+6025;T2;;ninguna
+6025;T7;;ninguna
+6126;T3;T9;T9
+6126;T9;T0;T0
+6126;T0;;ninguna
+6126;T1;;ninguna
+6126;T8;T9;T9
+6126;T9;T0;T0
+6126;T0;;ninguna
+6126;T6;;ninguna
+6226;T2;;ninguna
+6226;T7;;ninguna
+6326;T3;T9;T9
+6326;T9;T0;T0
+6326;T0;;ninguna
+6326;T1;;ninguna
+6326;T8;T9;T9
+6327;T9;T0;T0
+6327;T0;;ninguna
+6327;T6;;ninguna
+6427;T2;;ninguna
+6427;T7;;ninguna
+6527;T8;T9;T9
+6527;T9;T0;T0
+6527;T0;;ninguna
+6527;T6;;ninguna
+6527;T3;T9;T9
+6527;T9;T0;T0
+6527;T0;;ninguna
+6527;T1;;ninguna
+6628;T7;;ninguna
+6628;T2;;ninguna
+6728;T8;T9;T9
+6728;T9;T0;T0
+6728;T0;;ninguna
+6728;T3;T4 T9;T4
+6728;T4;T9;T9
+6728;T9;T0;T0
+6728;T0;;ninguna
+6828;T5;T1 T6 T9;T9
+6828;T9;T0 T1 T6;T6
+6828;T6;T0 T1;T1
+6828;T1;T0;T0
+6828;T0;;ninguna
+6929;T2;;ninguna
+6929;T7;;ninguna
+7029;T8;T9;T9
+7029;T9;T0;T0
+7029;T0;;ninguna
+7029;T6;;ninguna
+7029;T3;T9;T9
+7029;T9;T0;T0
+7029;T0;;ninguna
+7029;T1;;ninguna
+7129;T7;;ninguna
+7130;T2;;ninguna
+7230;T8;T9;T9
+7230;T9;T0;T0
+7230;T0;;ninguna
+7230;T6;;ninguna
+7230;T3;T9;T9
+7230;T9;T0;T0
+7230;T0;;ninguna
+7230;T1;;ninguna
+7330;T7;;ninguna
+7330;T2;;ninguna
+7431;T8;T9;T9
+7431;T9;T0;T0
+7431;T0;;ninguna
+7431;T6;;ninguna
+7431;T3;T9;T9
+7431;T9;T0;T0
+7431;T0;;ninguna
+7431;T1;;ninguna
+7531;T7;;ninguna
+7531;T2;;ninguna
+7631;T8;T9;T9
+7631;T9;T0;T0
+7631;T0;;ninguna
+7632;T6;;ninguna
+7632;T3;T9;T9
+7632;T9;T0;T0
+7632;T0;;ninguna
+7632;T1;;ninguna
+7731;T7;;ninguna
+7732;T2;;ninguna
+7831;T8;T9;T9
+7831;T9;T0;T0
+7831;T0;;ninguna
+7831;T6;;ninguna
+7832;T3;T9;T9
+7832;T9;T0;T0
+7832;T0;;ninguna
+7832;T1;;ninguna
+7932;T7;;ninguna
+7932;T2;;ninguna
+8032;T8;T9;T9
+8032;T9;T0;T0
+8032;T0;;ninguna
+8032;T6;;ninguna
+8032;T3;T9;T9
+8032;T9;T0;T0
+8032;T0;;ninguna
+8033;T1;;ninguna
+8132;T7;;ninguna
+8133;T2;;ninguna
+8233;T8;T9;T9
+8233;T9;T0;T0
+8233;T0;;ninguna
+8233;T6;;ninguna
+8233;T3;T9;T9
+8233;T9;T0;T0
+8233;T0;;ninguna
+8233;T1;;ninguna
+8333;T7;;ninguna
+8333;T2;;ninguna
+8434;T8;T9;T9
+8434;T9;T0;T0
+8434;T0;;ninguna
+8434;T3;T4 T9;T4
+8434;T4;T9;T9
+8434;T9;T0;T0
+8434;T0;;ninguna
+8533;T5;T1 T6 T9;T1
+8533;T1;T6 T9;T9
+8533;T9;T0 T6;T6
+8533;T6;T0;T0
+8533;T0;;ninguna
+8634;T2;;ninguna
+8634;T7;;ninguna
+8734;T3;T9;T9
+8734;T9;T0;T0
+8734;T0;;ninguna
+8734;T8;T4 T9;T4
+8734;T4;T9;T9
+8734;T9;T0;T0
+8734;T0;;ninguna
+8834;T5;T1 T6 T9;T1
+8835;T1;T6 T9;T6
+8835;T6;T9;T9
+8835;T9;T0;T0
+8835;T0;;ninguna
+8934;T2;;ninguna
+8934;T7;;ninguna
+9034;T3;T9;T9
+9034;T9;T0;T0
+9034;T0;;ninguna
+9034;T8;T4 T9;T4
+9035;T4;T9;T9
+9035;T9;T0;T0
+9035;T0;;ninguna
+9134;T5;T1 T6 T9;T6
+9134;T6;T1 T9;T1
+9134;T1;T9;T9
+9134;T9;T0;T0
+9134;T0;;ninguna
+9235;T2;;ninguna
+9235;T7;;ninguna
+9335;T8;T9;T9
+9335;T9;T0;T0
+9335;T0;;ninguna
+9335;T3;T4 T9;T9
+9335;T9;T0 T4;T4
+9335;T4;T0;T0
+9335;T0;;ninguna
+9435;T5;T1 T6 T9;T9
+9435;T9;T0 T1 T6;T0
+9435;T0;T1 T6;T6
+9435;T6;T1;T1
+9435;T1;;ninguna
+9536;T2;;ninguna
+9536;T7;;ninguna
+9636;T3;T9;T9
+9636;T9;T0;T0
+9636;T0;;ninguna
+9636;T1;;ninguna
+9636;T8;T9;T9
+9637;T9;T0;T0
+9637;T0;;ninguna
+9637;T6;;ninguna
+9737;T2;;ninguna
+9737;T7;;ninguna
+9837;T3;T9;T9
+9837;T9;T0;T0
+9837;T0;;ninguna
+9837;T1;;ninguna
+9837;T8;T9;T9
+9837;T9;T0;T0
+9837;T0;;ninguna
+9837;T6;;ninguna
+9938;T7;;ninguna
+9938;T2;;ninguna
+10038;T3;T9;T9
+10038;T9;T0;T0
+10038;T0;;ninguna
+10038;T8;T4 T9;T9
+10038;T9;T0 T4;T4
+10038;T4;T0;T0
+10038;T0;;ninguna
+10138;T5;T1 T6 T9;T1
+10139;T1;T6 T9;T9
+10139;T9;T0 T6;T0
+10139;T0;T6;T6
+10139;T6;;ninguna
+10238;T2;;ninguna
+10239;T7;;ninguna
+10339;T3;T9;T9
+10339;T9;T0;T0
+10339;T0;;ninguna
+10339;T1;;ninguna
+10339;T8;T9;T9
+10339;T9;T0;T0
+10339;T0;;ninguna
+10339;T6;;ninguna
+10439;T2;;ninguna
+10440;T7;;ninguna
+10539;T3;T9;T9
+10539;T9;T0;T0
+10539;T0;;ninguna
+10540;T1;;ninguna
+10540;T8;T9;T9
+10540;T9;T0;T0
+10540;T0;;ninguna
+10540;T6;;ninguna
+10640;T2;;ninguna
+10640;T7;;ninguna
+10740;T3;T9;T9
+10741;T9;T0;T0
+10741;T0;;ninguna
+10741;T1;;ninguna
+10742;T8;T9;T9
+10742;T9;T0;T0
+10742;T0;;ninguna
+10742;T6;;ninguna
+10842;T2;;ninguna
+10842;T7;;ninguna
+10942;T3;T9;T9
+10942;T9;T0;T0
+10942;T0;;ninguna
+10942;T8;T4 T9;T4
+10942;T4;T9;T9
+10942;T9;T0;T0
+10942;T0;;ninguna
+11043;T5;T1 T6 T9;T9
+11043;T9;T0 T1 T6;T0
+11043;T0;T1 T6;T6
+11043;T6;T1;T1
+11043;T1;;ninguna
+11143;T2;;ninguna
+11143;T7;;ninguna
+11243;T3;T9;T9
+11244;T9;T0;T0
+11244;T0;;ninguna
+11244;T1;;ninguna
+11244;T8;T9;T9
+11244;T9;T0;T0
+11244;T0;;ninguna
+11244;T6;;ninguna
+11344;T2;;ninguna
+11344;T7;;ninguna
+11444;T3;T9;T9
+11444;T9;T0;T0
+11444;T0;;ninguna
+11444;T8;T4 T9;T9
+11444;T9;T0 T4;T4
+11444;T4;T0;T0
+11445;T0;;ninguna
+11544;T5;T1 T6 T9;T1
+11544;T1;T6 T9;T6
+11544;T6;T9;T9
+11544;T9;T0;T0
+11544;T0;;ninguna
+11645;T2;;ninguna
+11645;T7;;ninguna
+11745;T3;T9;T9
+11745;T9;T0;T0
+11745;T0;;ninguna
+11745;T8;T4 T9;T4
+11745;T4;T9;T9
+11745;T9;T0;T0
+11745;T0;;ninguna
+11845;T5;T1 T6 T9;T6
+11846;T6;T1 T9;T9
+11846;T9;T0 T1;T1
+11846;T1;T0;T0
+11846;T0;;ninguna
+11945;T7;;ninguna
+11946;T2;;ninguna
+12045;T8;T9;T9
+12046;T9;T0;T0
+12046;T0;;ninguna
+12046;T6;;ninguna
+12046;T3;T9;T9
+12046;T9;T0;T0
+12047;T0;;ninguna
+12047;T1;;ninguna
+12145;T7;;ninguna
+12147;T2;;ninguna
+12245;T8;T9;T9
+12245;T9;T0;T0
+12245;T0;;ninguna
+12245;T6;;ninguna
+12247;T3;T9;T9
+12247;T9;T0;T0
+12247;T0;;ninguna
+12247;T1;;ninguna
+12346;T7;;ninguna
+12347;T2;;ninguna
+12445;T8;T9;T9
+12445;T9;T0;T0
+12445;T0;;ninguna
+12445;T6;;ninguna
+12447;T3;T9;T9
+12447;T9;T0;T0
+12448;T0;;ninguna
+12448;T1;;ninguna
+12545;T7;;ninguna
+12547;T2;;ninguna
+12646;T8;T9;T9
+12646;T9;T0;T0
+12646;T0;;ninguna
+12646;T6;;ninguna
+12647;T3;T9;T9
+12647;T9;T0;T0
+12647;T0;;ninguna
+12647;T1;;ninguna
+12746;T7;;ninguna
+12747;T2;;ninguna
+12846;T8;T9;T9
+12847;T9;T0;T0
+12847;T0;;ninguna
+12847;T6;;ninguna
+12847;T3;T9;T9
+12848;T9;T0;T0
+12848;T0;;ninguna
+12848;T1;;ninguna
+12946;T7;;ninguna
+12947;T2;;ninguna
+13046;T8;T9;T9
+13046;T9;T0;T0
+13046;T0;;ninguna
+13046;T6;;ninguna
+13047;T3;T9;T9
+13047;T9;T0;T0
+13047;T0;;ninguna
+13047;T1;;ninguna
+13147;T7;;ninguna
+13147;T2;;ninguna
+13247;T8;T9;T9
+13247;T9;T0;T0
+13247;T0;;ninguna
+13247;T6;;ninguna
+13248;T3;T9;T9
+13248;T9;T0;T0
+13248;T0;;ninguna
+13248;T1;;ninguna
+13347;T7;;ninguna
+13348;T2;;ninguna
+13447;T8;T9;T9
+13448;T9;T0;T0
+13448;T0;;ninguna
+13448;T6;;ninguna
+13448;T3;T9;T9
+13448;T9;T0;T0
+13449;T0;;ninguna
+13449;T1;;ninguna
+13548;T7;;ninguna
+13549;T2;;ninguna
+13648;T8;T9;T9
+13648;T9;T0;T0
+13649;T0;;ninguna
+13649;T6;;ninguna
+13649;T3;T9;T9
+13649;T9;T0;T0
+13649;T0;;ninguna
+13649;T1;;ninguna
+13749;T7;;ninguna
+13750;T2;;ninguna
+13849;T8;T9;T9
+13849;T9;T0;T0
+13849;T0;;ninguna
+13849;T6;;ninguna
+13850;T3;T9;T9
+13850;T9;T0;T0
+13850;T0;;ninguna
+13850;T1;;ninguna
+13950;T7;;ninguna
+13950;T2;;ninguna
+14050;T8;T9;T9
+14050;T9;T0;T0
+14050;T0;;ninguna
+14050;T6;;ninguna
+14050;T3;T9;T9
+14050;T9;T0;T0
+14050;T0;;ninguna
+14050;T1;;ninguna
+14150;T7;;ninguna
+14151;T2;;ninguna
+14250;T3;T9;T9
+14250;T9;T0;T0
+14250;T0;;ninguna
+14250;T1;;ninguna
+14251;T8;T9;T9
+14251;T9;T0;T0
+14251;T0;;ninguna
+14251;T6;;ninguna
+14351;T2;;ninguna
+14351;T7;;ninguna
+14451;T3;T9;T9
+14451;T9;T0;T0
+14451;T0;;ninguna
+14451;T1;;ninguna
+14451;T8;T9;T9
+14451;T9;T0;T0
+14451;T0;;ninguna
+14451;T6;;ninguna
+14551;T2;;ninguna
+14552;T7;;ninguna
+14652;T3;T9;T9
+14652;T9;T0;T0
+14652;T0;;ninguna
+14652;T1;;ninguna
+14652;T8;T9;T9
+14652;T9;T0;T0
+14652;T0;;ninguna
+14652;T6;;ninguna
+14752;T2;;ninguna
+14752;T7;;ninguna
+14852;T8;T9;T9
+14853;T9;T0;T0
+14853;T0;;ninguna
+14853;T3;T4 T9;T4
+14853;T4;T9;T9
+14853;T9;T0;T0
+14853;T0;;ninguna
+14952;T5;T1 T6 T9;T6
+14952;T6;T1 T9;T9
+14952;T9;T0 T1;T1
+14952;T1;T0;T0
+14952;T0;;ninguna
+15053;T7;;ninguna
+15053;T2;;ninguna
+15153;T8;T9;T9
+15153;T9;T0;T0
+15153;T0;;ninguna
+15153;T3;T4 T9;T4
+15153;T4;T9;T9
+15153;T9;T0;T0
+15153;T0;;ninguna
+15254;T5;T1 T6 T9;T9
+15254;T9;T0 T1 T6;T0
+15254;T0;T1 T6;T6
+15254;T6;T1;T1
+15254;T1;;ninguna
+15354;T7;;ninguna
+15354;T2;;ninguna
+15454;T8;T9;T9
+15454;T9;T0;T0
+15454;T0;;ninguna
+15454;T3;T4 T9;T4
+15455;T4;T9;T9
+15455;T9;T0;T0
+15455;T0;;ninguna
+15554;T5;T1 T6 T9;T1
+15554;T1;T6 T9;T9
+15554;T9;T0 T6;T0
+15554;T0;T6;T6
+15554;T6;;ninguna
+15654;T2;;ninguna
+15655;T7;;ninguna
+15755;T8;T9;T9
+15755;T9;T0;T0
+15755;T0;;ninguna
+15755;T3;T4 T9;T4
+15755;T4;T9;T9
+15755;T9;T0;T0
+15755;T0;;ninguna
+15855;T5;T1 T6 T9;T6
+15855;T6;T1 T9;T9
+15856;T9;T0 T1;T0
+15856;T0;T1;T1
+15856;T1;;ninguna
+15955;T2;;ninguna
+15956;T7;;ninguna
+16055;T3;T9;T9
+16055;T9;T0;T0
+16055;T0;;ninguna
+16056;T1;;ninguna
+16056;T8;T9;T9
+16056;T9;T0;T0
+16056;T0;;ninguna
+16056;T6;;ninguna
+16156;T2;;ninguna
+16156;T7;;ninguna
+16256;T3;T9;T9
+16256;T9;T0;T0
+16256;T0;;ninguna
+16256;T1;;ninguna
+16256;T8;T9;T9
+16257;T9;T0;T0
+16257;T0;;ninguna
+16257;T6;;ninguna
+16357;T2;;ninguna
+16357;T7;;ninguna
+16457;T3;T9;T9
+16457;T9;T0;T0
+16457;T0;;ninguna
+16457;T1;;ninguna
+16457;T8;T9;T9
+16457;T9;T0;T0
+16457;T0;;ninguna
+16457;T6;;ninguna
+16557;T2;;ninguna
+16557;T7;;ninguna
+16658;T3;T9;T9
+16658;T9;T0;T0
+16658;T0;;ninguna
+16658;T1;;ninguna
+16658;T8;T9;T9
+16658;T9;T0;T0
+16658;T0;;ninguna
+16658;T6;;ninguna
+16758;T2;;ninguna
+16758;T7;;ninguna
+16859;T3;T9;T9
+16859;T9;T0;T0
+16859;T0;;ninguna
+16859;T8;T4 T9;T9
+16859;T9;T0 T4;T0
+16859;T0;T4;T4
+16859;T4;;ninguna
+16959;T5;T1 T6 T9;T1
+16959;T1;T6 T9;T9
+16959;T9;T0 T6;T0
+16959;T0;T6;T6
+16960;T6;;ninguna
+17060;T2;;ninguna
+17060;T7;;ninguna
+17160;T3;T9;T9
+17160;T9;T0;T0
+17160;T0;;ninguna
+17160;T1;;ninguna
+17160;T8;T9;T9
+17160;T9;T0;T0
+17160;T0;;ninguna
+17160;T6;;ninguna
+17261;T2;;ninguna
+17261;T7;;ninguna
+17361;T3;T9;T9
+17361;T9;T0;T0
+17361;T0;;ninguna
+17361;T1;;ninguna
+17361;T8;T9;T9
+17361;T9;T0;T0
+17361;T0;;ninguna
+17361;T6;;ninguna
+17461;T7;;ninguna
+17461;T2;;ninguna
+17562;T8;T9;T9
+17562;T9;T0;T0
+17562;T0;;ninguna
+17562;T3;T4 T9;T4
+17562;T4;T9;T9
+17562;T9;T0;T0
+17562;T0;;ninguna
+17662;T5;T1 T6 T9;T6
+17662;T6;T1 T9;T1
+17662;T1;T9;T9
+17662;T9;T0;T0
+17662;T0;;ninguna
+17763;T2;;ninguna
+17763;T7;;ninguna
+17863;T8;T9;T9
+17863;T9;T0;T0
+17863;T0;;ninguna
+17863;T3;T4 T9;T9
+17863;T9;T0 T4;T0
+17863;T0;T4;T4
+17863;T4;;ninguna
+17964;T5;T1 T6 T9;T9
+17964;T9;T0 T1 T6;T6
+17964;T6;T0 T1;T1
+17964;T1;T0;T0
+17964;T0;;ninguna
+18064;T7;;ninguna
+18064;T2;;ninguna
+18164;T8;T9;T9
+18164;T9;T0;T0
+18165;T0;;ninguna
+18165;T3;T4 T9;T9
+18165;T9;T0 T4;T0
+18165;T0;T4;T4
+18165;T4;;ninguna
+18264;T5;T1 T6 T9;T9
+18264;T9;T0 T1 T6;T1
+18264;T1;T0 T6;T6
+18264;T6;T0;T0
+18264;T0;;ninguna
+18365;T7;;ninguna
+18365;T2;;ninguna
+18465;T3;T9;T9
+18465;T9;T0;T0
+18465;T0;;ninguna
+18465;T1;;ninguna
+18465;T8;T9;T9
+18465;T9;T0;T0
+18465;T0;;ninguna
+18465;T6;;ninguna
+18566;T2;;ninguna
+18566;T7;;ninguna
+18666;T3;T9;T9
+18666;T9;T0;T0
+18666;T0;;ninguna
+18666;T1;;ninguna
+18666;T8;T9;T9
+18666;T9;T0;T0
+18666;T0;;ninguna
+18666;T6;;ninguna
+18767;T2;;ninguna
+18767;T7;;ninguna
+18867;T3;T9;T9
+18867;T9;T0;T0
+18867;T0;;ninguna
+18867;T1;;ninguna
+18867;T8;T9;T9
+18867;T9;T0;T0
+18867;T0;;ninguna
+18867;T6;;ninguna
+18968;T2;;ninguna
+18968;T7;;ninguna
+19068;T3;T9;T9
+19068;T9;T0;T0
+19068;T0;;ninguna
+19068;T1;;ninguna
+19068;T8;T9;T9
+19068;T9;T0;T0
+19068;T0;;ninguna
+19068;T6;;ninguna
+19168;T2;;ninguna
+19168;T7;;ninguna
+19269;T3;T9;T9
+19269;T9;T0;T0
+19269;T0;;ninguna
+19269;T1;;ninguna
+19269;T8;T9;T9
+19269;T9;T0;T0
+19269;T0;;ninguna
+19269;T6;;ninguna
+19369;T2;;ninguna
+19369;T7;;ninguna
+19469;T3;T9;T9
+19470;T9;T0;T0
+19470;T0;;ninguna
+19470;T1;;ninguna
+19470;T8;T9;T9
+19470;T9;T0;T0
+19470;T0;;ninguna
+19470;T6;;ninguna
+19570;T2;;ninguna
+19570;T7;;ninguna
+19670;T8;T9;T9
+19670;T9;T0;T0
+19670;T0;;ninguna
+19670;T3;T4 T9;T4
+19670;T4;T9;T9
+19671;T9;T0;T0
+19671;T0;;ninguna
+19770;T5;T1 T6 T9;T1
+19770;T1;T6 T9;T9
+19770;T9;T0 T6;T6
+19770;T6;T0;T0
+19771;T0;;ninguna
+19871;T2;;ninguna
+19871;T7;;ninguna
+19971;T3;T9;T9
+19971;T9;;ninguna
+19971;T8;T4 T9;T4
+19971;T4;T9;T9
+19971;T9;;ninguna
+20072;T5;T9;T9

@@ -1,0 +1,48 @@
+RESULTADOS DE LA EJECUCION
+==========================
+
+Politica: aleatoria
+Duracion: 31272 ms
+
+Hilos: 9
+  Hilo 1: T0
+  Hilo 2: T0
+  Hilo 3: T0
+  Hilo 4: T1, T2, T3
+  Hilo 5: T4, T5
+  Hilo 6: T6, T7, T8
+  Hilo 7: T9
+  Hilo 8: T9
+  Hilo 9: T9
+
+Tiempos de las transiciones temporales (ms):
+  T2 = 150
+  T3 = 150
+  T5 = 300
+  T7 = 150
+  T8 = 150
+
+Invariantes de plaza (verificados luego de cada disparo):
+  Verificaciones: 992
+  Violaciones: 0
+  Resultado: CUMPLE
+
+Politica (se consulta solo despues de cada disparo):
+  Decisiones: 991
+  Con mas de una despertable: 33
+  En esas decisiones, transiciones del conflicto en P1:
+    T1: candidata   16 veces, elegida    6 ( 37.5%)
+    T4: candidata   11 veces, elegida    8 ( 72.7%)
+    T6: candidata   17 veces, elegida    7 ( 41.2%)
+
+Invariantes de transicion (analisis del log con una expresion regular):
+  Tarjeta:       96 (48.0%)
+  Alto riesgo:   8 (4.0%)
+  Transferencia: 96 (48.0%)
+  Completos:     200
+  Disparos de T9 en el log: 200
+  Transiciones sobrantes: 0
+  Resultado: CUMPLE (no sobra ninguna transicion y cada T9 cierra un invariante completo)
+
+Hilos vivos al terminar: 0
+RESULTADO DE LA EJECUCION: CORRECTA
