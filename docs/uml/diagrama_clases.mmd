@@ -1,0 +1,227 @@
+---
+title: Diagrama de clases - Sistema de procesamiento de transacciones de pago
+---
+classDiagram
+    direction TB
+
+    class Main {
+        +main(String[] args)$
+    }
+    class EjecucionesMultiples {
+        -POLITICAS String[]$
+        -REPETICIONES_TIEMPOS int$
+        +main(String[] args)$
+        -encabezado() String$
+        -fila(escenario, etiqueta, config, e) String$
+    }
+    class Ejecucion {
+        <<utility>>
+        +ejecutar(Properties config, Path directorio, String etiqueta) EventLog$
+    }
+    class ConfigurationLoader {
+        +cargar(String ruta) Properties
+    }
+    class ConcurrentSimulation {
+        -MARCADO_INICIAL int[]$
+        -PESOS_INVARIANTES int[][]$
+        -CONSTANTES_INVARIANTES int[]$
+        -CONFLICTO_P1 int[]$
+        -PRIORIDADES int[]$
+        -SECUENCIAS int[][]$
+        -config Properties
+        -registro TransitionLog
+        +ejecutar() EventLog
+        +getTransitionLog() TransitionLog
+        +conflicto() int[]$
+        -crearRed() PetriNet
+        -crearLimite(int invariantes) LimiteDeDisparos
+        -crearPolitica() Politica
+        -crearTiempos() long[]
+    }
+    class TransitionWorker {
+        -monitor MonitorInterface
+        -secuencia int[]
+        -causaDelCorte RuntimeException
+        +run() void
+        +getCausaDelCorte() RuntimeException
+    }
+    class Runnable {
+        <<interface>>
+        +run() void
+    }
+    class EventLog {
+        -politica String
+        -duracionMs long
+        -verificaciones int
+        -violaciones int
+        -conteos Map~String,Integer~
+        -sobrante String
+        -vecesCandidata int[]
+        -vecesElegida int[]
+        -hilosVivos int
+        -error String
+        +registrarConteos(Map conteos) void
+        +registrarSobrante(String sobrante) void
+        +registrarEstadisticaPolitica(conflicto, candidata, elegida) void
+        +registrarError(String error) void
+        +exitosa() boolean
+    }
+    class LogAnalyzer {
+        -INVARIANTES Pattern$
+        -sobrante String
+        +analizar(Path archivo) Map
+        +analizar(String secuencia) Map
+        +getSobrante() String
+        +esValido() boolean
+        +main(String[] args)$
+    }
+    class ResultWriter {
+        +escribirTransiciones(log, transiciones, detalle, decisiones) void
+        +escribirResultados(EventLog eventLog, Path archivo) void
+    }
+    class MonitorInterface {
+        <<interface>>
+        +fireTransition(int transition) boolean
+    }
+    class Monitor {
+        -mutex Semaphore
+        -red PetriNet
+        -tiempo TimeController
+        -bandejas Bandejas
+        -politica Politica
+        -registro TransitionLog
+        -verificador InvariantChecker
+        -limite LimiteDeDisparos
+        -cortada boolean
+        +Monitor(red, politica, registro, verificador, tiempo, limite)
+        +fireTransition(int transition) boolean
+        -dormirEnBandeja(int t) void
+        -tomarMutexLibre() boolean
+        -disparar(int t, Thread hilo) void
+        -senalizarSiguiente(int disparada) void
+        -calcularDespertables() boolean[]
+        -esperarVentana(int t, Thread hilo) void
+        -salirSinDisparar() void
+        -pasarElMutexAlTerminar() void
+        -cortar(String motivo) void
+    }
+    class TransitionLog {
+        -secuencia StringBuilder
+        -detalle List~String~
+        -decisiones List~String~
+        -vecesCandidata int[]
+        -vecesElegida int[]
+        ~registrar(int t, String hilo, String marcado) void
+        ~registrarDecision(t, despertables, elegida) void
+        +vecesCandidata() int[]
+        +vecesElegida() int[]
+        +guardarSecuencia(Path p) void
+        +guardarDetalle(Path p) void
+        +guardarDecisiones(Path p) void
+    }
+    class Bandejas {
+        -bandejas Semaphore[]
+        -esperando int[]
+        ~anotar(int t) void
+        ~dormir(int t) boolean
+        ~tomarAvisoPendiente(int t) boolean
+        ~retirar(int t) void
+        ~hayEsperando(int t) boolean
+        ~despertar(int t) void
+        ~primeraConEsperando() int
+    }
+    class PetriNet {
+        -pre int[][]
+        -post int[][]
+        -marcado int[]
+        +estaSensibilizada(int t) boolean
+        +getSensibilizadas() boolean[]
+        ~disparar(int t) boolean
+        +getMarcado() int[]
+    }
+    class LimiteDeDisparos {
+        +SIN_LIMITE int$
+        -limite int[]
+        -disparos int[]
+        +sinLimite(int transiciones) LimiteDeDisparos$
+        ~agotada(int t) boolean
+        ~terminada() boolean
+        ~registrar(int t) void
+        +disparos() int[]
+    }
+    class TimeController {
+        +INFINITO long$
+        -alfa long[]
+        -beta long[]
+        -timestampSensibilizado long[]
+        -hiloEsperandoVentana Thread[]
+        +evaluarVentana(int t) Ventana
+        +tiempoFaltante(int t) long
+        +actualizarTimestamps(antes, despues, disparada) void
+        +marcarEsperandoVentana(int t, Thread hilo) void
+        +limpiarEsperandoVentana(int t, Thread hilo) void
+        +hayOtroEsperandoVentana(int t, Thread hilo) boolean
+        +hayAlguienEsperandoVentana(int t) boolean
+        +esTemporal(int t) boolean
+    }
+    class Ventana {
+        <<enumeration>>
+        NO_TEMPORAL
+        ANTES_DE_VENTANA
+        DENTRO_DE_VENTANA
+        DESPUES_DE_VENTANA
+    }
+    class InvariantChecker {
+        -red PetriNet
+        -pesos int[][]
+        -constantes int[]
+        -verificaciones int
+        -violaciones int
+        +verificar() void
+        -incumplidos(int[] marcado) String
+    }
+    class ViolacionInvarianteException {
+        <<exception>>
+    }
+    class Politica {
+        <<interface>>
+        +NINGUNA int$
+        +seleccionar(boolean[] despertables) int
+        +nombre() String
+    }
+    class PoliticaAleatoria {
+        -azar Random
+        +seleccionar(boolean[] despertables) int
+    }
+    class PoliticaPriorizada {
+        -prioridades int[]
+        -respaldo PoliticaAleatoria
+        +seleccionar(boolean[] despertables) int
+    }
+
+    EjecucionesMultiples ..> Ejecucion : crea N veces
+    Main ..> Ejecucion : usa
+    Main ..> ConfigurationLoader : lee
+    EjecucionesMultiples ..> ConfigurationLoader : lee
+    Ejecucion ..> ConcurrentSimulation : crea
+    Ejecucion ..> LogAnalyzer : valida el log
+    Ejecucion ..> ResultWriter : escribe
+    ConcurrentSimulation ..> EventLog : devuelve
+    ConcurrentSimulation ..> Monitor : crea
+    ConcurrentSimulation ..> PetriNet : crea
+    ConcurrentSimulation ..> LimiteDeDisparos : crea
+    ConcurrentSimulation "1" *-- "9" TransitionWorker : crea y join
+    Runnable <|.. TransitionWorker : implementa
+    TransitionWorker --> MonitorInterface : fireTransition
+    MonitorInterface <|.. Monitor : implementa
+    Monitor *-- Bandejas : posee
+    Monitor o-- PetriNet : usa
+    Monitor o-- TimeController : usa
+    Monitor o-- LimiteDeDisparos : consulta
+    Monitor o-- InvariantChecker : verifica
+    Monitor o-- Politica : usa
+    Monitor o-- TransitionLog : registra
+    TimeController ..> Ventana : devuelve
+    InvariantChecker ..> ViolacionInvarianteException : lanza
+    Politica <|.. PoliticaPriorizada : implementa
+    Politica <|.. PoliticaAleatoria : implementa

@@ -1,0 +1,106 @@
+sequenceDiagram
+    title Monitor de concurrencia - disparo de una transicion (con tiempo y politica)
+    autonumber
+    actor W as Worker (TransitionWorker)
+    participant M as Monitor
+    participant MX as Mutex (Semaphore 1, fair)
+    participant TC as TimeController
+    participant R as PetriNet
+    participant LD as LimiteDeDisparos
+    participant C as InvariantChecker
+    participant L as TransitionLog
+    participant B as Bandejas
+    participant P as Politica
+
+    W->>M: fireTransition(t)
+    M->>MX: acquireUninterruptibly()
+    Note over M,MX: si lo interrumpen esperando el mutex, igual entra: la interrupcion se atiende adentro
+    loop mientras no dispare ni deba salir
+        M->>LD: terminada() / agotada(t)
+        LD-->>M: fin
+        alt fin = true o la ejecucion ya fue cortada
+            Note over M,LD: salirSinDisparar(): si termino, pasa el mutex a un hilo dormido (fin en cadena), si no, release()
+            M-->>W: false (el worker termina su run)
+        else interrumpieron al hilo
+            Note over M,B: cortar(): marca la ejecucion como cortada y pasa el mutex en cadena, todos salen con false
+            M-->>W: false
+        else sigue la ejecucion
+            M->>TC: hayOtroEsperandoVentana(t, hiloActual)
+            TC-->>M: otroEsperando
+            M->>R: estaSensibilizada(t)
+            R-->>M: sensibilizada (M - Pre[.,t] >= 0)
+            alt no sensibilizada u otroEsperando = true
+                Note over M,B: Se trata como NO sensibilizada (si otro duerme por la ventana de t, nadie se cuela)
+                Note over M: dormirEnBandeja(t)
+                M->>B: anotar(t)
+                M->>MX: release()
+                M->>B: dormir(t)
+                Note over B: Bloqueado en la bandeja de t (semaforo en 0)
+                alt despertado
+                    B-->>M: hilo despertado (hereda el mutex por Signal and Exit)
+                else interrumpido mientras dormia
+                    loop hasta recuperar el mutex
+                        M->>B: tomarAvisoPendiente(t)
+                        Note over M,B: si justo lo habian despertado, el aviso trae el mutex
+                        M->>MX: tryAcquire(1 ms)
+                        Note over M,B: si nadie lo desperto, toma el mutex libre y hace retirar(t)
+                    end
+                    Note over M: restaura la interrupcion: el loop corta la ejecucion
+                end
+                Note over M: Vuelve al loop con el mutex tomado
+            else sensibilizada
+                M->>TC: evaluarVentana(t)
+                TC->>TC: transcurrido = ahora - timestampSensibilizado[t]
+                TC-->>M: Ventana
+                alt NO_TEMPORAL o DENTRO_DE_VENTANA (alfa <= transcurrido <= beta)
+                    M->>R: getSensibilizadas() (antes)
+                    M->>R: disparar(t)
+                    R->>R: marcado = marcado - Pre[.,t] + Post[.,t]
+                    M->>LD: registrar(t)
+                    M->>TC: actualizarTimestamps(antes, despues, t)
+                    Note over TC: Solo se marca ahora() en las que pasaron de NO sensibilizadas a sensibilizadas
+                    M->>L: registrar(t, hilo, marcado)
+                    M->>C: verificar()
+                    Note over L,C: se registra ANTES de verificar: el disparo que rompe un invariante queda en el log
+                    alt se viola un invariante de plaza
+                        C-->>M: ViolacionInvarianteException
+                        Note over M,B: cortar(): marca la ejecucion como cortada y pasa el mutex en cadena, los demas hilos salen con false
+                        M-->>W: relanza ViolacionInvarianteException (W guarda la causa y termina)
+                    else invariantes de plaza OK
+                        alt la ejecucion quedo terminada (ultimo T9, LimiteDeDisparos)
+                            Note over M,B: pasarElMutexAlTerminar(): despierta a un dormido con el mutex, sin consultar la politica
+                        else sigue la ejecucion
+                            M->>R: getSensibilizadas()
+                            M->>LD: agotada(t) para cada t
+                            M->>B: hayEsperando(t) para cada t
+                            M->>TC: hayAlguienEsperandoVentana(t) para cada t
+                            M->>M: despertables = sensibilizadas AND NOT agotadas AND esperando AND NOT esperandoVentana
+                            Note over M,P: UNICO momento en que actua la politica
+                            M->>P: seleccionar(despertables)
+                            P-->>M: tSeleccionada (-1 solo si no hay ninguna despertable)
+                            M->>L: registrarDecision(t, despertables, tSeleccionada)
+                            alt hay al menos una despertable
+                                M->>B: despertar(tSeleccionada)
+                                Note over M,B: Signal and Exit: sale SIN liberar el mutex, el despertado continua con el
+                            else ninguna despertable
+                                M->>MX: release()
+                            end
+                        end
+                        M-->>W: true (disparo exitoso)
+                    end
+                else ANTES_DE_VENTANA (transcurrido < alfa)
+                    M->>TC: marcarEsperandoVentana(t, hiloActual)
+                    M->>TC: tiempoFaltante(t)
+                    TC-->>M: espera = timestampSensibilizado + alfa - ahora
+                    M->>MX: release()
+                    M->>M: Thread.sleep(espera)
+                    Note over M: Duerme FUERA del mutex. Se despierta solo, nadie lo senaliza. Si lo interrumpen, restaura la interrupcion y sigue
+                    M->>MX: acquireUninterruptibly()
+                    M->>TC: limpiarEsperandoVentana(t, hiloActual)
+                    Note over M: La marca se baja DESPUES del acquire, luego vuelve al loop
+                else DESPUES_DE_VENTANA (beta infinito, no ocurre)
+                    Note over M,TC: Con beta = infinito esta rama no se ejecuta
+                end
+            end
+        end
+    end
