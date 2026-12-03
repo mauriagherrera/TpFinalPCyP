@@ -44,6 +44,18 @@ def analizar(texto):
         resto = resto[:m.start()] + intercalado + resto[m.end():]
     return conteos, resto
 
+def leer_esperados(carpeta):
+    """Lee simulacion.invariantes de config/tp2.properties."""
+    ruta = os.path.join(carpeta, "..", "config", "tp2.properties")
+    try:
+        with open(ruta, encoding="utf-8") as f:
+            for linea in f:
+                linea = linea.strip()
+                if linea.startswith("simulacion.invariantes="):
+                    return int(linea.split("=", 1)[1])
+    except OSError:
+        sys.exit(f"ERROR: no se encontro el archivo de configuracion: {os.path.abspath(ruta)}")
+    sys.exit("ERROR: falta simulacion.invariantes en config/tp2.properties")
 
 def main():
     carpeta = os.path.dirname(os.path.abspath(__file__))
@@ -54,6 +66,7 @@ def main():
 
     conteos, resto = analizar(contenido)
     completos = sum(conteos.values())
+    esperados = leer_esperados(carpeta)
 
     print("Archivo:", os.path.abspath(archivo))
     print(f"  Tarjeta:       {conteos['tarjeta']}")
@@ -61,12 +74,14 @@ def main():
     print(f"  Transferencia: {conteos['transferencia']}")
     print(f"  Completos:     {completos}")
     print(f"  Disparos de T9 en el log: {contenido.count('T9')}")
-    if resto == "":
-        print("OK: no sobro ninguna transicion, el log es valido.")
-    else:
+    print(f"  Esperados (configuracion): {esperados}")
+    if resto != "":
         sobrantes = len(re.findall(r'T\d+', resto)) or 1
         print(f"ERROR: el log no es valido, sobraron {sobrantes} transiciones: {resto}")
-
+    elif completos != esperados:
+        print(f"ERROR: se completaron {completos} invariantes y se esperaban {esperados}.")
+    else:
+        print("OK: no sobro ninguna transicion y se completaron los invariantes pedidos.")
 
 if __name__ == "__main__":
     main()
